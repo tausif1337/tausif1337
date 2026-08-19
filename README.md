@@ -32,28 +32,28 @@
 
 ```yaml
 name:        Md. Tausif Hossain
-role:        Senior Software Engineer & Tech Lead
+role:        Founder · Technical Lead & Senior Software Engineer · Lead Instructor
 location:    🇧🇩 Narayanganj, Bangladesh (GMT+6)
 timezone:    GMT+6  (overlap: 4h US-East · 6h EU · full APAC/MENA)
-homes:       DevTechGuru (Tech Lead, since 2021)
-             TechnicalBind (Founder, since 2017)
-             Ostad (Instructor, since 2025)
+homes:       TechnicalBind (Founder & Self-Employed, since 2017)
+             DevTechGuru (Technical Lead & Senior Software Engineer, since 2021)
+             Ostad (Lead Instructor, since 2025)
 education:   B.Sc. in Computer Science & Engineering, IUB
 focus:       Python · Django · TypeScript · React · Next.js · AWS · System Design
 domains:     [HealthTech, PropTech, Enterprise SaaS]
 ships_to:    [🇺🇸 US, 🇬🇧 UK, 🇨🇦 Canada, 🇩🇪 Germany, 🇦🇪 UAE, 🇸🇦 Saudi, 🇦🇺 Australia, 🇲🇾 Malaysia, 🇿🇦 South Africa]
-open_to:     "Remote Senior / Staff Full-Stack or Tech Lead roles"
+open_to:     "Remote Senior / Staff Full-Stack or Technical Lead roles"
 hobbies:     [📚 Reading, ✈️ Traveling, ⚽ FIFA with friends]
 ```
 
-**9+ years** writing software for production across three engineering homes: Tech Lead at **DevTechGuru** since 2021, founder of **TechnicalBind** since 2017, and instructor at **Ostad** since 2025. Stack runs on **Python/Django** + **TypeScript/React/Next.js** + **AWS**. Most of what I write, teach, and review draws from systems currently in production for clients across **9 countries**.
+**9+ years** writing software for production across three concurrent roles: **Founder & Self-Employed at TechnicalBind** since 2017, **Technical Lead & Senior Software Engineer at DevTechGuru** since 2021, and **Lead Instructor at Ostad** since 2025. Stack runs on **Python/Django** + **TypeScript/React/Next.js** + **AWS**. Most of what I write, teach, and review draws from systems currently in production for clients across **9 countries**.
 
 <img src="./thoughtworks-gif_dribbble.gif" height="240px" align="right" alt="Coding animation"/>
 
-- 📡 **Open to remote roles** — Senior / Staff Full-Stack or Tech Lead
-- 🔭 **DevTechGuru** — Tech Lead on a cross-functional team shipping HealthTech, PropTech, and enterprise SaaS to clients in **9 countries** across **12+ timezones**
-- 🏗️ **TechnicalBind** — independent software studio I started in 2017, still operating with a small distributed team
-- 🎓 **Ostad** — teaching advanced full-stack engineering, drawn from production work shipped at DevTechGuru and TechnicalBind
+- 📡 **Open to remote roles** — Senior / Staff Full-Stack or Technical Lead
+- 🔭 **DevTechGuru** — Technical Lead & Senior Software Engineer on a cross-functional team shipping HealthTech, PropTech, and enterprise SaaS to clients in **9 countries** across **12+ timezones**
+- 🏗️ **TechnicalBind** — the independent software studio I founded in 2017 and still own and run, self-employed, with a small distributed team
+- 🎓 **Ostad** — Lead Instructor for the advanced full-stack track, drawn from production work shipped at DevTechGuru and TechnicalBind
 - 👥 **2,300+ engineers mentored** across the three through written code review, design review, and one-on-one coaching
 - 📐 Focus: system design, technical leadership, RFC/ADR-driven design, async code review, production-grounded practice
 - 🛠️ Stack: **Python/Django** + **TypeScript/React/Next.js** on **AWS**
@@ -99,11 +99,11 @@ hobbies:     [📚 Reading, ✈️ Traveling, ⚽ FIFA with friends]
 <td width="50%" valign="top">
 
 ### 🚀 DevTechGuru
-**Technical Lead**
+**Technical Lead & Senior Software Engineer**
 <br/>📅 *Nov 2021 – Present*
 <br/>📍 *Dhaka, Bangladesh*
 
-- 🎯 Tech Lead on a cross-functional team (web, backend, mobile) shipping HealthTech, PropTech, and enterprise SaaS products
+- 🎯 Technical Lead on a cross-functional team (web, backend, mobile) shipping HealthTech, PropTech, and enterprise SaaS products; promoted Trainee to Senior Software Engineer in 27 months
 - 🌍 Delivered to clients in **US, UK, Canada, Germany, UAE, Saudi Arabia, Australia, Malaysia, and South Africa**, async across **12+ timezones**
 - ☁️ Architect and operate production systems on **AWS (EC2, S3, IAM, CloudFront, Route 53)** with self-hosted PostgreSQL/MySQL on EC2
 - 🔄 Contributed to the move toward **trunk-based development**, **GitHub Actions CI/CD**, mandatory PR review, and **RFC-first** design
@@ -114,7 +114,7 @@ hobbies:     [📚 Reading, ✈️ Traveling, ⚽ FIFA with friends]
 <td width="50%" valign="top">
 
 ### 🏗️ TechnicalBind
-**Founder & Tech Lead** *(concurrent, independent studio)*
+**Founder & Self-Employed** *(concurrent, independent studio)*
 <br/>📅 *Feb 2017 – Present*
 <br/>📍 *Bangladesh*
 
@@ -130,7 +130,7 @@ hobbies:     [📚 Reading, ✈️ Traveling, ⚽ FIFA with friends]
 <td width="50%" valign="top">
 
 ### 🎓 Ostad
-**Software Engineering Instructor** *(concurrent, part-time)*
+**Lead Instructor** *(concurrent, part-time)*
 <br/>📅 *Jun 2025 – Present*
 <br/>📍 *Remote*
 
@@ -164,7 +164,7 @@ hobbies:     [📚 Reading, ✈️ Traveling, ⚽ FIFA with friends]
 #### 🦴 Orthopedic Implant Decision Support
 <sub>HealthTech / Clinical Decision Support</sub>
 
-Clinical tool that processes orthopedic X-rays to recommend trial implant sizing and positioning. **Role: Tech Lead** — architected the Django/React stack, integrated the in-house ML team's segmentation model, and owned AWS productionization and surgeon-facing UX. Cut pre-operative planning time by ~40% on the first ward where it was deployed.
+Clinical tool that processes orthopedic X-rays to recommend trial implant sizing and positioning. **Role: Technical Lead** — architected the Django/React stack, integrated the in-house ML team's segmentation model, and owned AWS productionization and surgeon-facing UX. Cut pre-operative planning time by ~40% on the first ward where it was deployed.
 
 `Django` · `DRF` · `React` · `OpenCV` · `DICOM` · `MySQL` · `AWS`
 
