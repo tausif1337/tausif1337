@@ -32,11 +32,11 @@
 
 ```yaml
 name:        Md. Tausif Hossain
-role:        Founder · Technical Lead & Senior Software Engineer · Lead Instructor
+role:        Founder · Technical Lead · Lead Instructor
 location:    🇧🇩 Narayanganj, Bangladesh (GMT+6)
 timezone:    GMT+6  (overlap: 4h US-East · 6h EU · full APAC/MENA)
 homes:       TechnicalBind (Founder & Self-Employed, since 2017)
-             DevTechGuru (Technical Lead & Senior Software Engineer, since 2021)
+             DevTechGuru (Technical Lead, since 2021)
              Ostad (Lead Instructor, since 2025)
 education:   B.Sc. in Computer Science & Engineering, IUB
 focus:       Python · Django · TypeScript · React · Next.js · AWS · System Design
@@ -46,15 +46,15 @@ open_to:     "Remote Senior / Staff Full-Stack or Technical Lead roles"
 hobbies:     [📚 Reading, ✈️ Traveling, ⚽ FIFA with friends]
 ```
 
-**9+ years** writing software for production across three concurrent roles: **Founder & Self-Employed at TechnicalBind** since 2017, **Technical Lead & Senior Software Engineer at DevTechGuru** since 2021, and **Lead Instructor at Ostad** since 2025. Stack runs on **Python/Django** + **TypeScript/React/Next.js** + **AWS**. Most of what I write, teach, and review draws from systems currently in production for clients across **9 countries**.
+**9+ years** writing software for production across three concurrent roles: **Founder & Self-Employed at TechnicalBind** since 2017, **Technical Lead at DevTechGuru** since 2021, and **Lead Instructor at Ostad** since 2025. Stack runs on **Python/Django** + **TypeScript/React/Next.js** + **AWS**. Most of what I write, teach, and review draws from systems currently in production for clients across **9 countries**.
 
 <img src="./thoughtworks-gif_dribbble.gif" height="240px" align="right" alt="Coding animation"/>
 
 - 📡 **Open to remote roles** — Senior / Staff Full-Stack or Technical Lead
-- 🔭 **DevTechGuru** — Technical Lead & Senior Software Engineer on a cross-functional team shipping HealthTech, PropTech, and enterprise SaaS to clients in **9 countries** across **12+ timezones**
+- 🔭 **DevTechGuru** — Technical Lead on a cross-functional team shipping HealthTech, PropTech, and enterprise SaaS to clients in **9 countries** across **12+ timezones**
 - 🏗️ **TechnicalBind** — the independent software studio I founded in 2017 and still own and run, self-employed, with a small distributed team
 - 🎓 **Ostad** — Lead Instructor for the advanced full-stack track, drawn from production work shipped at DevTechGuru and TechnicalBind
-- 👥 **2,300+ engineers mentored** across the three through written code review, design review, and one-on-one coaching
+- 👥 **3,200+ engineers mentored** across the three through written code review, design review, and one-on-one coaching
 - 📐 Focus: system design, technical leadership, RFC/ADR-driven design, async code review, production-grounded practice
 - 🛠️ Stack: **Python/Django** + **TypeScript/React/Next.js** on **AWS**
 - ✍️ Writing about async-first engineering and production lessons at [tausif.bd/blog](https://tausif.bd/blog)
@@ -99,7 +99,7 @@ hobbies:     [📚 Reading, ✈️ Traveling, ⚽ FIFA with friends]
 <td width="50%" valign="top">
 
 ### 🚀 DevTechGuru
-**Technical Lead & Senior Software Engineer**
+**Technical Lead**
 <br/>📅 *Nov 2021 – Present*
 <br/>📍 *Dhaka, Bangladesh*
 
